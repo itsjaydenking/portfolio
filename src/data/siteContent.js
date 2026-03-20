@@ -105,8 +105,8 @@ export const projects = {
     },
     {
       title: "Spots",
-      liveUrl: "https://itsjaydenking.github.io/spots/",
-      githubUrl: "https://github.com/itsjaydenking/spots",
+      liveUrl: "https://itsjaydenking.github.io/se_project_spots/",
+      githubUrl: "https://github.com/itsjaydenking/se_project_spots",
       description:
         "A mobile-responsive photo-sharing app focused on interaction design, responsiveness, and frontend performance.",
       stack: ["HTML5", "CSS3", "JavaScript", "REST APIs"],
