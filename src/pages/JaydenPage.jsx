@@ -101,8 +101,8 @@ function JaydenPage() {
             <article className="card contact-card">
               <h2>View D&amp;D in a Castle profile</h2>
               <p>
-                Ideal for visitors who want to view your featured profile and
-                public-facing industry presence.
+                Ideal for visitors who want to view my featured profile with D&D
+                in a Castle.
               </p>
               <a
                 className="button"
