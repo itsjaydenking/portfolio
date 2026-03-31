@@ -594,6 +594,46 @@ button:focus-visible {
   margin: 0;
 }
 
+.social-links {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 1.2rem;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition:
+    transform var(--transition),
+    background-color var(--transition),
+    border-color var(--transition);
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--page-accent) 40%, var(--border));
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Hero-specific alignment */
+.social-hero {
+  margin-top: 1.5rem;
+}
+
+/* Footer spacing */
+.footer-social {
+  margin-top: 1rem;
+}
+
 @media (max-width: 960px) {
   .featured-testimonials-grid {
     grid-template-columns: 1fr;

@@ -98,6 +98,11 @@ function ContactPage() {
             </a>
           </div>
 
+          {/* 👇 ADD THIS RIGHT HERE */}
+          <div className="contact-social">
+            <SocialLinks />
+          </div>
+
           <div className="stacked-cards contact-notes">
             <article className="card compact-card">
               <h2>Email guide</h2>

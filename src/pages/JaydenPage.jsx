@@ -12,6 +12,7 @@ import {
   profileLinks,
   sharedContact,
 } from "../data/siteContent";
+import SocialLinks from "../components/SocialLinks";
 
 function JaydenPage() {
   return (
@@ -60,6 +61,7 @@ function JaydenPage() {
                 Team Collaborations
               </a>
             </div>
+            <SocialLinks variant="hero" />
           </div>
 
           <aside className="card hero-side-card">

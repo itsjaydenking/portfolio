@@ -1,5 +1,6 @@
 import { Link, NavLink } from "react-router-dom";
 import { sharedContent, profileLinks } from "../data/siteContent";
+import SocialLinks from "../components/SocialLinks";
 
 function Layout({ theme = "shared", children }) {
   return (
@@ -32,6 +33,10 @@ function Layout({ theme = "shared", children }) {
           <div>
             <p className="footer-title">{sharedContent.siteTitle}</p>
             <p className="footer-copy">{sharedContent.intro}</p>
+
+            <div className="footer-social">
+              <SocialLinks />
+            </div>
           </div>
 
           <div className="footer-links">

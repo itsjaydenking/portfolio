@@ -13,6 +13,9 @@ export const profileLinks = {
     "https://drive.google.com/file/d/1f6fKxzosOwdpuzk_UDSgVIB8lGidhgR5/view?usp=sharing",
   startPlaying: "https://startplaying.games/gm/itsjaydenking",
   dndInACastle: "https://dndinacastle.com/pages/dungeon-masters/jayden-king",
+  instagram: "https://www.instagram.com/itsjaydenking/",
+  threads: "https://www.threads.com/@itsjaydenking",
+  twitch: "https://www.twitch.tv/itsjaydenking",
 };
 
 export const sharedContact = {
