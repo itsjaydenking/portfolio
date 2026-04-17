@@ -1,5 +1,6 @@
 import Layout from "../components/Layout";
 import SectionTitle from "../components/SectionTitle";
+import SocialLinks from "../components/SocialLinks";
 import {
   contactOptions,
   profileLinks,
